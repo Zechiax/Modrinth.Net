@@ -114,7 +114,7 @@ jobs:
 
       - name: Publish GitHub release
         if: steps.publish_nuget.outputs.PACKAGE_NAME != ''
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           version: ${{ steps.release_version.outputs.version }}
           publish: true
@@ -132,4 +132,4 @@ jobs:
 
     steps:
       - name: Update draft release notes
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
